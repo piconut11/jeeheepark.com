@@ -1,0 +1,16 @@
+# 사이트 전체 설정. 보통은 고칠 일 없음.
+title: Jeehee Park
+description: "Artist Jeehee Park. 박지희 포트폴리오"
+url: "https://jeeheepark.com"
+collections:
+  works:
+    output: true
+    permalink: /works/:name/
+  texts:
+    output: true
+defaults:
+  - scope: { path: "", type: works }
+    values: { layout: work }
+  - scope: { path: "" }
+    values: { layout: default }
+exclude: [README.md]

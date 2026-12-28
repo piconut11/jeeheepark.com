@@ -1,0 +1,49 @@
+---
+layout: default
+---
+{% assign w = site.data.works | where: "slug", page.slug | first %}
+<article class="work">
+  <h1>{{ w.title }}</h1>
+  <p class="meta">{% if w.site %}{{ w.site }}, {% endif %}{{ w.year }}</p>
+  {% if w.exhibited %}<p class="meta">Exhibited: {{ w.exhibited }}</p>{% endif %}
+  {% for img in page.images %}
+  <figure>
+    <img src="{{ '/assets/images/' | append: img.file | relative_url }}" alt="{{ img.caption | default: w.title }}" loading="lazy">
+    {% if img.caption %}<figcaption>{{ img.caption }}</figcaption>{% endif %}
+  </figure>
+  {% endfor %}
+  {% for v in page.videos %}
+  <figure class="video">
+    <div class="embed"><iframe src="{% if v.youtube %}https://www.youtube-nocookie.com/embed/{{ v.youtube }}{% else %}{{ v.embed }}{% endif %}" title="{{ v.caption | default: w.title }}" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></div>
+    {% if v.caption %}<figcaption>{{ v.caption }}</figcaption>{% endif %}
+  </figure>
+  {% endfor %}
+  {% if page.credit %}<p class="meta">{{ page.credit }}</p>{% endif %}
+  <div class="text">{{ content }}</div>
+  {% if page.color_index %}
+  <section class="color-index">
+    <h2>Color Index</h2>
+    {% for c in page.color_index %}
+      {% if c.images %}
+      <details>
+        <summary>{{ c.name }}</summary>
+        <div class="ci-images">
+        {% for img in c.images %}
+          <figure>
+            <img src="{{ '/assets/images/' | append: img.file | relative_url }}" alt="{{ img.caption | default: c.name }}" loading="lazy">
+            {% if img.caption %}<figcaption>{{ img.caption }}</figcaption>{% endif %}
+          </figure>
+        {% endfor %}
+        {% if c.video %}
+          <figure class="video"><div class="embed"><iframe src="{{ c.video }}" title="{{ c.name }}" loading="lazy" allow="autoplay; fullscreen" allowfullscreen></iframe></div></figure>
+        {% endif %}
+        </div>
+      </details>
+      {% else %}
+      <p class="ci-name">{{ c.name }}</p>
+      {% endif %}
+    {% endfor %}
+  </section>
+  {% endif %}
+  {% if page.links.size > 0 %}<ul class="links">{% for l in page.links %}<li><a href="{{ l.url }}">{{ l.label }}</a></li>{% endfor %}</ul>{% endif %}
+</article>

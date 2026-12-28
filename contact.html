@@ -1,0 +1,8 @@
+---
+title: Contact
+permalink: /contact/
+---
+{% assign c = site.data.contact %}
+<p>Email: <a href="mailto:{{ c.email }}">{{ c.email }}</a></p>
+<p>{{ c.location }}</p>
+{% if c.instagram != "" %}<p><a href="{{ c.instagram }}">Instagram</a></p>{% endif %}

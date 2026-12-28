@@ -1,0 +1,26 @@
+---
+layout: default
+---
+{% comment %} 첫 화면. 폰: 작은 사진 목록. 노트북: 왼쪽 제목 목록 + 오른쪽 큰 사진. 작업 순서는 _data/works.yml {% endcomment %}
+<div class="home">
+  <ol class="index">
+  {% for w in site.data.works %}
+    <li>
+      <a href="{{ '/works/' | append: w.slug | append: '/' | relative_url }}">
+        <img class="thumb" src="{{ '/assets/images/' | append: w.thumb | relative_url }}" alt="" loading="lazy">
+        <span class="t">{{ w.title }}</span>
+        <span class="m">{% if w.site %}{{ w.site }}, {% endif %}{{ w.year }}</span>
+      </a>
+    </li>
+  {% endfor %}
+  </ol>
+  <div class="grid" aria-hidden="true">
+  {% for w in site.data.works %}
+    {% assign big = w.thumb | replace: '_thumb', '' %}
+    <a href="{{ '/works/' | append: w.slug | append: '/' | relative_url }}" tabindex="-1">
+      <img src="{{ '/assets/images/' | append: big | relative_url }}" alt="" loading="lazy">
+      <span>{{ w.title }}, {{ w.year }}</span>
+    </a>
+  {% endfor %}
+  </div>
+</div>

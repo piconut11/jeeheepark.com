@@ -1,0 +1,63 @@
+# 첫 화면 작업 목록. 위에 있을수록 첫 화면 위쪽에 나와.
+# 한 작업 = "- slug:" 로 시작하는 한 덩어리. 줄 앞 띄어쓰기는 그대로 둬.
+#
+# slug: 주소에 쓰이는 이름 (영어 소문자와 - 만). _works 폴더의 파일 이름과 같아야 해.
+# title: 작품 제목
+# site: 조사한 장소나 건물 (작품 정체성의 일부)
+# year: 작업 연도
+# exhibited: 전시한 곳, 도시, 연도 (없으면 줄 지워도 됨)
+# thumb: assets/images 안의 썸네일 파일 (작업 폴더/01_thumb.jpg)
+
+- slug: cannot-learn-to-draw-circles
+  title: "The Unfinished Circle: A Recurring Form"
+  site: Vacant land in an undeveloped new town, Songdo
+  year: 2024
+  exhibited: "하늘하늘한, Machine Room, Platform-L, Seoul, 2024"
+  thumb: cannot-learn-to-draw-circles/01_thumb.jpg
+
+- slug: elliptical-orbit-1
+  title: Elliptical Orbit 1
+  site: Former Kyungsung Textile office building, Yeongdeungpo, Seoul
+  year: 2022
+  exhibited: The Reference, Seoul, 2022
+  thumb: elliptical-orbit-1/01_thumb.jpg
+
+- slug: drawing-elliptical-orbit
+  title: Drawing Elliptical Orbit
+  site: The Mill 6, Tsuen Wan, Hong Kong
+  year: 2021–22
+  exhibited: CHAT (Centre for Heritage, Arts and Textile), Hong Kong, 2021
+  thumb: drawing-elliptical-orbit/01_thumb.jpg
+
+- slug: fuzzy-crystals
+  title: The Fuzzy Crystals
+  site: Koreatown, Los Angeles
+  year: 2020
+  exhibited: Onsu Gong-gan, Seoul, 2020
+  thumb: fuzzy-crystals/01_thumb.jpg
+
+- slug: imagine-scientific-imaginary-scene
+  title: Imagine Scientific Imaginary Scene
+  site: Sannam-dong, Cheongju
+  year: 2016
+  exhibited: Cheongju Art Studio exhibition hall, 2016
+  thumb: imagine-scientific-imaginary-scene/01_thumb.jpg
+
+- slug: rectangle-parallelogram
+  title: When Does a Rectangle Become a Parallelogram?
+  site: Nonhyeon-dong, Seoul
+  year: 2015
+  exhibited: Alternative Space Loop, Seoul, 2015
+  thumb: rectangle-parallelogram/01_thumb.jpg
+
+- slug: elephant-in-the-room
+  title: Elephant in the Room
+  site: London
+  year: 2014
+  exhibited: Hanmi Gallery, London, 2014
+  thumb: elephant-in-the-room/01_thumb.jpg
+
+- slug: selected-drawings
+  title: Selected Drawings
+  year: 2019–
+  thumb: selected-drawings/01_thumb.jpg

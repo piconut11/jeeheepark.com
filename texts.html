@@ -1,0 +1,16 @@
+---
+title: Texts
+permalink: /texts/
+---
+<h2 class="sub">Writing</h2>
+<ul>
+{% assign ts = site.texts | sort: "date_label" | reverse %}{% for t in ts %}
+  <li><a href="{{ t.url | relative_url }}">{{ t.title }}</a>{% if t.title_ko != "" %} · {{ t.title_ko }}{% endif %}, {{ t.date_label }}</li>
+{% endfor %}
+</ul>
+<h2 class="sub">Press &amp; links</h2>
+<ul>
+{% for p in site.data.press %}
+  <li><a href="{{ p.url }}">{{ p.title }}</a>, {{ p.source }}, {{ p.year }}</li>
+{% endfor %}
+</ul>

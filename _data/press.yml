@@ -1,0 +1,25 @@
+# 기사·글 링크. 새 기사는 아래 형식으로 한 덩어리 추가하면 돼. 최신이 위로.
+# title: 글이나 기사 제목
+# source: 매체나 기관 이름
+# year: 연도
+# url: 주소 (https:// 부터 통째로)
+
+- title: "Accumulated Silence Layer"
+  source: Cité internationale des arts
+  year: 2024
+  url: https://www.citeinternationaledesarts.fr/en/evenements/linstallation-accumulated-silence-layer-de-jee-hee-park-presente-ses-projets-en-cours-aux-cotes-de-documents-darchives-issus-de-ses-travaux-precedents-qui-inscrivent-cette-recherche-actuelle-dans/
+
+- title: "Mold and Milieu (Adeena Mey)"
+  source: Park Jeehee – Drawing Elliptical Orbit, Arts Council Korea
+  year: 2023
+  url: https://ualresearchonline.arts.ac.uk/id/eprint/20341/
+
+- title: "Orbit 1 documentation book"
+  source: Issuu
+  year: 2022
+  url: https://issuu.com/contactjeehee/docs/deo1web1
+
+- title: "Alumni: Jeehee Park"
+  source: MAK Center for Art and Architecture
+  year: 2019
+  url: https://www.makcenter.org/alumni/jeehee-park
