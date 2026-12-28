@@ -8,6 +8,13 @@
 # exhibited: 전시한 곳, 도시, 연도 (없으면 줄 지워도 됨)
 # thumb: assets/images 안의 썸네일 파일 (작업 폴더/01_thumb.jpg)
 
+- slug: accumulated-silence-layer
+  title: Accumulated Silence Layer
+  site: "Sites in Yona Friedman's Ville Spatiale drawings, Paris"
+  year: 2025
+  exhibited: "Vitrine, Cité internationale des arts, Paris, 2024–25"
+  thumb: accumulated-silence-layer/01_thumb.jpg
+
 - slug: cannot-learn-to-draw-circles
   title: "The Unfinished Circle: A Recurring Form"
   site: Vacant land in an undeveloped new town, Songdo
@@ -26,7 +33,7 @@
   title: Drawing Elliptical Orbit
   site: The Mill 6, Tsuen Wan, Hong Kong
   year: 2021–22
-  exhibited: CHAT (Centre for Heritage, Arts and Textile), Hong Kong, 2021
+  exhibited: CHAT (Centre for Heritage, Arts and Textile), Hong Kong, 2022
   thumb: drawing-elliptical-orbit/01_thumb.jpg
 
 - slug: fuzzy-crystals
@@ -35,6 +42,13 @@
   year: 2020
   exhibited: Onsu Gong-gan, Seoul, 2020
   thumb: fuzzy-crystals/01_thumb.jpg
+
+- slug: glenfiddich
+  title: "1:1 x 1:99.475"
+  site: Warehouses and factory of the Glenfiddich distillery, Dufftown
+  year: 2017
+  exhibited: "Artists at Glenfiddich, Dufftown / Neo Geography 1, Centre d'art Neuchâtel / Neo Geography 2, Post Territory Ujeongguk, Seoul, 2017"
+  thumb: glenfiddich/01_thumb.jpg
 
 - slug: imagine-scientific-imaginary-scene
   title: Imagine Scientific Imaginary Scene
