@@ -3,19 +3,16 @@ slug: accumulated-silence-layer
 # 캡션 형식: 제목, 재료, 크기, 연도. 모르면 caption 줄을 지워도 돼.
 # 포트폴리오 캡션: Drawing, PVC film glass beads, 107x20x20cm, 2025 (어느 사진인지 확인 필요)
 images:
+  - file: accumulated-silence-layer/13.jpg
   - file: accumulated-silence-layer/01.jpg
   - file: accumulated-silence-layer/02.jpg
-  - file: accumulated-silence-layer/03.jpg
   - file: accumulated-silence-layer/04.jpg
   - file: accumulated-silence-layer/05.jpg
   - file: accumulated-silence-layer/06.jpg
   - file: accumulated-silence-layer/07.jpg
   - file: accumulated-silence-layer/08.jpg
-  - file: accumulated-silence-layer/09.jpg
-  - file: accumulated-silence-layer/10.jpg
   - file: accumulated-silence-layer/11.jpg
   - file: accumulated-silence-layer/12.jpg
-  - file: accumulated-silence-layer/13.jpg
 credit: "Photo credit: Maurine Tric"
 links: []
 ---
