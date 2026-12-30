@@ -59,4 +59,5 @@ permalink: /cv/
 - 2022 research book «부록:» / Appendix (Elliptical Orbit, supported by Arts Council Korea ART & TECH), with texts by Wang Weiwei, Dawoon Chung, Adeena Mey ("Mold and Milieu") and interviews with Kim Kyungdo and Park Seyoung
 
 ### Talks
+- 2025 Seeing Closely from Afar (멀리서 자세히 보기), artist talk, Paju Typography Institute (PaTI), Paju
 - 2022 Lecture performance for the research book launch, Seoul
